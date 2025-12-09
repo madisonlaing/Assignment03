@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Neon Arcade Dodge Game</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div class="game-outline">
+		<header>
+			<h1>PIXEL DODGE</h1>
+			<p class="subtitle">Use ← → or A / D to move. Avoid the red pixels, and collect white pixels!</p>
+		</header>
+
+		<div class="hud">
+			<div class="hud-item">
+				<span class="label">Score</span>
+				<span id="score">0</span>
+			</div>
+			<div class="hud-item">
+				<span class="label">Best</span>
+				<span id="best-score">0</span>
+			</div>
+			<div class="hud-item">
+				<span class="label">Lives</span>
+				<span id="lives">3</span>
+			</div>
+		</div>
+
+		<div class="canvas-container">
+			<canvas id="gamecanvas" width="480" height="640"></canvas>
+
+			<div id="overlay" class="overlay">
+				<div class="overlay-card">
+					<h2 id="overlay-title">NEON DODGE</h2>
+					<p id="overlay-message">
+						Move left and right to dodge the red blocks and collect green orbs.
+					</p>
+					<button id="start-btn">Start Game</button>
+					<p class="small-text">Controls: ← → or A / D</p>
+				</div>
+			</div>
+		</div>
+
+		<footer>
+			<p>
+			Inspired by some of my favourite 70s and 80s arcade games.
+			</p>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
